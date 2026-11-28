@@ -7,8 +7,12 @@ Homebrew tap for Sahil's apps. It currently has one cask:
 ## Install
 
 ```sh
-brew install --cask sahilux/tap/meterkat
+brew tap sahilux/tap
+brew trust sahilux/tap
+brew install --cask meterkat
 ```
+
+Homebrew asks you to trust third-party taps before it loads their casks, which is what `brew trust` does.
 
 ## Updating a cask for a new release
 
