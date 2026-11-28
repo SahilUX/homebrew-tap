@@ -17,10 +17,10 @@ Homebrew asks you to trust third-party taps before it loads their casks, which i
 ## Updating a cask for a new release
 
 1. Edit `Casks/<name>.rb` and bump `version`.
-2. Download the release zip and get its checksum:
+2. Download the release DMG and get its checksum:
 
    ```sh
-   shasum -a 256 <release zip>
+   shasum -a 256 <release dmg>
    ```
 
 3. Put that value in `sha256`, then run the audit commands in [AGENTS.md](AGENTS.md).
