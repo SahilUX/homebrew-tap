@@ -7,7 +7,7 @@ cask "meterkat" do
   desc "Track AI coding plan usage and reset times"
   homepage "https://github.com/SahilUX/meterkat"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Meterkat.app"
 end
