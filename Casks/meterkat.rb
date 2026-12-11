@@ -1,6 +1,6 @@
 cask "meterkat" do
-  version "2.8.3"
-  sha256 "a32698c7efaab8bab175da57fdfb185af16bc88caf29c484357aa034a30476c5"
+  version "2.9.0"
+  sha256 "72a5028704dc1136ca6e8ffcacabe8253617c68ae51962cf0832d7859b81a792"
 
   url "https://github.com/SahilUX/meterkat/releases/download/v#{version}/Meterkat.dmg"
   name "Meterkat"
